@@ -1,4 +1,4 @@
-I created tormesbot to assist other microbiologists who are not computer savvy to be able to run tormes with minimal skills and knowledge in manipulating the metadata and parsing arguments to a HPC environment.
+I created tormesbot to assist other microbiologists who are not computer savvy in manipulating the metadata and parsing arguments to a HPC environment.
 
 The script makes the following assumptions:
 
